@@ -1,0 +1,26 @@
+# ─── Build artifacts (STM32CubeIDE / GCC ARM) ─────────────────────────────────
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# ─── IDE metadata ─────────────────────────────────────────────────────────────
+.settings/
+.cproject
+.project
+.mxproject
+*.launch
+
+# ─── System ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
