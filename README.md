@@ -1,4 +1,4 @@
-# 🏠 Smart Building — Système domotique STM32L053
+# 🏠 Smart Building : Système domotique STM32L053
 
 Projet de domotique embarquée développé en équipe à l'**ESIEA** sur carte **STM32L053R8 (Nucleo-L053R8)**.  
 Toute la couche bas-niveau est écrite **sans HAL** (accès direct aux registres), en C bare-metal.
@@ -9,14 +9,14 @@ Toute la couche bas-niveau est écrite **sans HAL** (accès direct aux registres
 
 | Module | Fichier | Description |
 |--------|---------|-------------|
-| **F1 — Accès PIN** | `f1_acces_pin.c` | Clavier matriciel 4×4, affichage LCD, verrouillage 30 s après 3 erreurs, alarme buzzer |
-| **F2 — Thermostat** | `f2_thermostat.c` | Lecture température via ADC, retour visuel LED RGB (< 18 °C → bleu / 18–28 °C → vert / > 28 °C → rouge) |
-| **F3 — Portail garage** | `f3_portail.c` | Capteur HC-SR04 ultrason, anti-collision, contrôle servomoteur PWM |
-| **F4 — Volets** | `f4_volets.c` | Capteur LDR, ouverture/fermeture automatique des volets (servomoteur), 3 niveaux de luminosité |
-| **F5 — Éclairage** | `f5_eclairage.c` | Éclairage LED RGB adaptatif en fonction de la luminosité ambiante |
-| **F6 — Centrale alarme** | `f6_centrale.c` | Tableau de bord LCD, gestion centralisée des alarmes, variables partagées entre modules |
-| **B1 — Veille** | `b1_veille.c` | Mode sleep/standby pour économie d'énergie |
-| **B2 — Mélodies** | `b2_melodies.c` | Mélodies buzzer pour alertes et confirmations |
+| **F1 : Accès PIN** | `f1_acces_pin.c` | Clavier matriciel 4×4, affichage LCD, verrouillage 30 s après 3 erreurs, alarme buzzer |
+| **F2 : Thermostat** | `f2_thermostat.c` | Lecture température via ADC, retour visuel LED RGB (< 18 °C → bleu / 18–28 °C → vert / > 28 °C → rouge) |
+| **F3 : Portail garage** | `f3_portail.c` | Capteur HC-SR04 ultrason, anti-collision, contrôle servomoteur PWM |
+| **F4 : Volets** | `f4_volets.c` | Capteur LDR, ouverture/fermeture automatique des volets (servomoteur), 3 niveaux de luminosité |
+| **F5 : Éclairage** | `f5_eclairage.c` | Éclairage LED RGB adaptatif en fonction de la luminosité ambiante |
+| **F6 : Centrale alarme** | `f6_centrale.c` | Tableau de bord LCD, gestion centralisée des alarmes, variables partagées entre modules |
+| **B1 : Veille** | `b1_veille.c` | Mode sleep/standby pour économie d'énergie |
+| **B2 : Mélodies** | `b2_melodies.c` | Mélodies buzzer pour alertes et confirmations |
 
 ---
 
@@ -58,7 +58,7 @@ STM32L053R8TX_FLASH.ld      ← script linker
 
 ## ⚙️ Compilation
 
-Projet STM32CubeIDE — importer le dossier directement dans l'IDE :
+Projet STM32CubeIDE, importer le dossier directement dans l'IDE :
 
 1. **File → Import → Existing Projects into Workspace**
 2. Sélectionner ce dossier
@@ -82,5 +82,5 @@ Projet STM32CubeIDE — importer le dossier directement dans l'IDE :
 
 ## 📚 Contexte
 
-Projet académique ESIEA — cours d'informatique embarquée.  
+Projet académique ESIEA (cours d'informatique embarquée).  
 Objectif : concevoir un système domotique complet sur microcontrôleur à ressources limitées, sans système d'exploitation, en exploitant directement les registres du STM32L053.
